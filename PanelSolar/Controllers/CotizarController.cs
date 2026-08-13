@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using PanelSolar.Helpers;
 using PanelSolar.Models;
-
+//Versión .NET 6.0  
 namespace PanelSolar.Controllers
 {
     public class CotizarController : Controller
